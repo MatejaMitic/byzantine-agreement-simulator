@@ -1,4 +1,4 @@
-# SON · Dogovor sa potpisanim porukama
+# Simulacija vizantijskog dogovora sa potpisanim porukama
 
 Konzolna aplikacija prikazuje kako čvorovi potpuno povezane mreže donose odluku kada izvor pošalje dve različite potpisane vrednosti ili posrednik ošteti već potpisanu poruku. Svako slanje ima redni broj i putanju. Simulacija može da se zaustavi i nastavi u drugom procesu iz snimka stanja.
 

@@ -1,4 +1,4 @@
-# SON · Signed-message Byzantine agreement
+# Byzantine Agreement Simulator
 
 A Python command-line simulator for the Byzantine generals problem on a fully connected network. Follow a signed bit from its source through each relay, see which Ed25519 signatures verify, and compare the values that honest receivers decide on. You can pause after any delivery and resume the same message queue in a new process.
 
