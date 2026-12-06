@@ -1,0 +1,21 @@
+SON — simulacija potpisanih poruka
+Ulazi simulacije:
+Ulaz: N=4, m=1, izvor=honest, režim=assignment, seed=7
+Podrazumevana vrednost pri neuspešnoj proveri ili nejednoznačnom skupu je −1.
+Početni izbor: izvor čvor 0 (honest), bit=1, neispravni čvorovi=[2]
+Početni FIFO red: 3 dostava
+Napad posrednika: čvor 2 pri prvom prosleđivanju menja bajt tela.
+Isporuka #1: čvor 0 šalje čvoru 1; telo=1, vrednost=1; cela putanja=[0 → 1]; potpis i putanja: ispravni
+Isporuka #2: čvor 0 šalje čvoru 2; telo=1, vrednost=1; cela putanja=[0 → 2]; potpis i putanja: ispravni
+Isporuka #3: čvor 0 šalje čvoru 3; telo=1, vrednost=1; cela putanja=[0 → 3]; potpis i putanja: ispravni
+Isporuka #4: čvor 1 šalje čvoru 2; telo=1, vrednost=1; cela putanja=[0 → 1 → 2]; potpis i putanja: ispravni
+Isporuka #5: čvor 1 šalje čvoru 3; telo=1, vrednost=1; cela putanja=[0 → 1 → 3]; potpis i putanja: ispravni
+Isporuka #6: čvor 2 šalje čvoru 1; telo=0, vrednost=-1; cela putanja=[0 → 2 → 1]; greška potpisa: neispravno; upisana podrazumevana vrednost −1
+Isporuka #7: čvor 2 šalje čvoru 3; telo=1, vrednost=1; cela putanja=[0 → 2 → 3]; potpis i putanja: ispravni
+Isporuka #8: čvor 3 šalje čvoru 1; telo=1, vrednost=1; cela putanja=[0 → 3 → 1]; potpis i putanja: ispravni
+Isporuka #9: čvor 3 šalje čvoru 2; telo=1, vrednost=1; cela putanja=[0 → 3 → 2]; potpis i putanja: ispravni
+Završni skupovi i odluke:
+Čvor 0: primljeno={}, autentično={}, skup za odluku (assignment)={}, odluka=-1
+Čvor 1: primljeno={-1, 1}, autentično={1}, skup za odluku (assignment)={-1, 1}, odluka=-1
+Čvor 2: primljeno={1}, autentično={1}, skup za odluku (assignment)={1}, odluka=1
+Čvor 3: primljeno={1}, autentično={1}, skup za odluku (assignment)={1}, odluka=1

@@ -1,0 +1,44 @@
+SON — simulacija potpisanih poruka
+Ulazi simulacije:
+Ulaz: N=5, m=2, izvor=faulty, režim=assignment, seed=7
+Podrazumevana vrednost pri neuspešnoj proveri ili nejednoznačnom skupu je −1.
+Početni izbor: izvor čvor 2 (faulty), bit=0, neispravni čvorovi=[1, 2]
+Početni FIFO red: 4 dostava
+Ekvivokacija: čvor 0 dobija bit 1, ostali 0.
+Napad posrednika: čvor 1 pri prvom prosleđivanju menja bajt tela.
+Isporuka #9: čvor 1 šalje čvoru 3; telo=0, vrednost=0; cela putanja=[2 → 1 → 3]; potpis i putanja: ispravni
+Isporuka #10: čvor 1 šalje čvoru 4; telo=0, vrednost=0; cela putanja=[2 → 1 → 4]; potpis i putanja: ispravni
+Isporuka #11: čvor 3 šalje čvoru 0; telo=0, vrednost=0; cela putanja=[2 → 3 → 0]; potpis i putanja: ispravni
+Isporuka #12: čvor 3 šalje čvoru 1; telo=0, vrednost=0; cela putanja=[2 → 3 → 1]; potpis i putanja: ispravni
+Isporuka #13: čvor 3 šalje čvoru 4; telo=0, vrednost=0; cela putanja=[2 → 3 → 4]; potpis i putanja: ispravni
+Isporuka #14: čvor 4 šalje čvoru 0; telo=0, vrednost=0; cela putanja=[2 → 4 → 0]; potpis i putanja: ispravni
+Isporuka #15: čvor 4 šalje čvoru 1; telo=0, vrednost=0; cela putanja=[2 → 4 → 1]; potpis i putanja: ispravni
+Isporuka #16: čvor 4 šalje čvoru 3; telo=0, vrednost=0; cela putanja=[2 → 4 → 3]; potpis i putanja: ispravni
+Isporuka #17: čvor 1 šalje čvoru 3; telo=1, vrednost=1; cela putanja=[2 → 0 → 1 → 3]; potpis i putanja: ispravni
+Isporuka #18: čvor 1 šalje čvoru 4; telo=1, vrednost=1; cela putanja=[2 → 0 → 1 → 4]; potpis i putanja: ispravni
+Isporuka #19: čvor 3 šalje čvoru 1; telo=1, vrednost=1; cela putanja=[2 → 0 → 3 → 1]; potpis i putanja: ispravni
+Isporuka #20: čvor 3 šalje čvoru 4; telo=1, vrednost=1; cela putanja=[2 → 0 → 3 → 4]; potpis i putanja: ispravni
+Isporuka #21: čvor 4 šalje čvoru 1; telo=1, vrednost=1; cela putanja=[2 → 0 → 4 → 1]; potpis i putanja: ispravni
+Isporuka #22: čvor 4 šalje čvoru 3; telo=1, vrednost=1; cela putanja=[2 → 0 → 4 → 3]; potpis i putanja: ispravni
+Isporuka #23: čvor 3 šalje čvoru 0; telo=0, vrednost=0; cela putanja=[2 → 1 → 3 → 0]; potpis i putanja: ispravni
+Isporuka #24: čvor 3 šalje čvoru 4; telo=0, vrednost=0; cela putanja=[2 → 1 → 3 → 4]; potpis i putanja: ispravni
+Isporuka #25: čvor 4 šalje čvoru 0; telo=0, vrednost=0; cela putanja=[2 → 1 → 4 → 0]; potpis i putanja: ispravni
+Isporuka #26: čvor 4 šalje čvoru 3; telo=0, vrednost=0; cela putanja=[2 → 1 → 4 → 3]; potpis i putanja: ispravni
+Isporuka #27: čvor 0 šalje čvoru 1; telo=0, vrednost=0; cela putanja=[2 → 3 → 0 → 1]; potpis i putanja: ispravni
+Isporuka #28: čvor 0 šalje čvoru 4; telo=0, vrednost=0; cela putanja=[2 → 3 → 0 → 4]; potpis i putanja: ispravni
+Isporuka #29: čvor 1 šalje čvoru 0; telo=0, vrednost=0; cela putanja=[2 → 3 → 1 → 0]; potpis i putanja: ispravni
+Isporuka #30: čvor 1 šalje čvoru 4; telo=0, vrednost=0; cela putanja=[2 → 3 → 1 → 4]; potpis i putanja: ispravni
+Isporuka #31: čvor 4 šalje čvoru 0; telo=0, vrednost=0; cela putanja=[2 → 3 → 4 → 0]; potpis i putanja: ispravni
+Isporuka #32: čvor 4 šalje čvoru 1; telo=0, vrednost=0; cela putanja=[2 → 3 → 4 → 1]; potpis i putanja: ispravni
+Isporuka #33: čvor 0 šalje čvoru 1; telo=0, vrednost=0; cela putanja=[2 → 4 → 0 → 1]; potpis i putanja: ispravni
+Isporuka #34: čvor 0 šalje čvoru 3; telo=0, vrednost=0; cela putanja=[2 → 4 → 0 → 3]; potpis i putanja: ispravni
+Isporuka #35: čvor 1 šalje čvoru 0; telo=0, vrednost=0; cela putanja=[2 → 4 → 1 → 0]; potpis i putanja: ispravni
+Isporuka #36: čvor 1 šalje čvoru 3; telo=0, vrednost=0; cela putanja=[2 → 4 → 1 → 3]; potpis i putanja: ispravni
+Isporuka #37: čvor 3 šalje čvoru 0; telo=0, vrednost=0; cela putanja=[2 → 4 → 3 → 0]; potpis i putanja: ispravni
+Isporuka #38: čvor 3 šalje čvoru 1; telo=0, vrednost=0; cela putanja=[2 → 4 → 3 → 1]; potpis i putanja: ispravni
+Završni skupovi i odluke:
+Čvor 0: primljeno={-1, 0, 1}, autentično={0, 1}, skup za odluku (assignment)={-1, 0, 1}, odluka=-1
+Čvor 1: primljeno={0, 1}, autentično={0, 1}, skup za odluku (assignment)={0, 1}, odluka=-1
+Čvor 2: primljeno={}, autentično={}, skup za odluku (assignment)={}, odluka=-1
+Čvor 3: primljeno={0, 1}, autentično={0, 1}, skup za odluku (assignment)={0, 1}, odluka=-1
+Čvor 4: primljeno={0, 1}, autentično={0, 1}, skup za odluku (assignment)={0, 1}, odluka=-1

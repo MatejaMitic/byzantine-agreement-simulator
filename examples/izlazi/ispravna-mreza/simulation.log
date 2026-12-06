@@ -1,0 +1,14 @@
+SON — simulacija potpisanih poruka
+Ulazi simulacije:
+Ulaz: N=4, m=0, izvor=honest, režim=assignment, seed=7
+Podrazumevana vrednost pri neuspešnoj proveri ili nejednoznačnom skupu je −1.
+Početni izbor: izvor čvor 2 (honest), bit=0, neispravni čvorovi=[]
+Početni FIFO red: 3 dostava
+Isporuka #1: čvor 2 šalje čvoru 0; telo=0, vrednost=0; cela putanja=[2 → 0]; potpis i putanja: ispravni
+Isporuka #2: čvor 2 šalje čvoru 1; telo=0, vrednost=0; cela putanja=[2 → 1]; potpis i putanja: ispravni
+Isporuka #3: čvor 2 šalje čvoru 3; telo=0, vrednost=0; cela putanja=[2 → 3]; potpis i putanja: ispravni
+Završni skupovi i odluke:
+Čvor 0: primljeno={0}, autentično={0}, skup za odluku (assignment)={0}, odluka=0
+Čvor 1: primljeno={0}, autentično={0}, skup za odluku (assignment)={0}, odluka=0
+Čvor 2: primljeno={}, autentično={}, skup za odluku (assignment)={}, odluka=-1
+Čvor 3: primljeno={0}, autentično={0}, skup za odluku (assignment)={0}, odluka=0

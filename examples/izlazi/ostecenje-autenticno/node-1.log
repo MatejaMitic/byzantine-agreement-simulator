@@ -1,0 +1,4 @@
+Prijem #1: od čvora 0; telo=1, vrednost=1; cela putanja=[0 → 1]; potpis i putanja: ispravni
+Prijem #6: od čvora 2; telo=0, vrednost=-1; cela putanja=[0 → 2 → 1]; greška potpisa: neispravno; upisana podrazumevana vrednost −1
+Prijem #8: od čvora 3; telo=1, vrednost=1; cela putanja=[0 → 3 → 1]; potpis i putanja: ispravni
+Čvor 1: primljeno={-1, 1}, autentično={1}, skup za odluku (authenticated)={1}, odluka=1
